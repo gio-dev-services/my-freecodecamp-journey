@@ -73,5 +73,6 @@ Collection of workshops and practical labs completed during the official **Pytho
 - [x] **Implement the Bisection Method** (Lab) - [`Implement_the_Bisection_Method.py`](09-Algorithms/Implement_the_Bisection_Method.py)
 - [x] **Implement the Quicksort Algorithm** (Lab) - [`Implement_the_Quicksort_Algorithm.py`](09-Algorithms/Implement_the_Quicksort_Algorithm.py)
 - [x] **Implement the Selection Sort Algorithm** (Lab) - [`Implement_the_Selection_Sort_Algorithm.py`](09-Algorithms/Implement_the_Selection_Sort_Algorithm.py)
-
+- [x] **Implement the Luhn Algorithm** (Lab) - [`Implement_the_Luhn_Algorithm.py`](09-Algorithms/Implement_the_Luhn_Algorithm.py)
+      
 ---
